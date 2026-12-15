@@ -1,9 +1,10 @@
-# 👋 Hello! I'm Thong Vo | Data Scientist | Machine Learning & AI Enthusiast
+# 👋 Hello! I'm Thong Vo | Senior Data Analyst & Data Scientist
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-thongvhoang-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/thongvhoang/)
+[![Website](https://img.shields.io/badge/Website-thongvhoang.github.io-222222?logo=githubpages&logoColor=white)](https://thongvhoang.github.io)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-thongvhoang2161-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/thongvhoang2161)
 [![Google Scholar](https://img.shields.io/badge/Google%20Scholar-Profile-4285F4?logo=googlescholar&logoColor=white)](https://scholar.google.com/citations?user=iIYRmHsAAAAJ&hl=en)
 
-Welcome to my GitHub! I'm a dedicated Data Scientist with a passion for transforming data into impactful business solutions. My expertise lies in **Machine Learning**, **Deep Learning**, **Business Intelligence**, and **Computer Vision**. I have over three years of experience working on diverse projects that have helped businesses optimize their operations, enhance customer experiences, and drive growth.
+Welcome to my GitHub! I'm a senior data professional with a passion for transforming data into impactful business solutions. My work spans **Analytics Engineering**, **Business Intelligence**, **Machine Learning** and **Computer Vision**, and I have worked on diverse projects that help businesses optimize their operations, enhance customer experiences, and drive growth.
 
 ## 🔍 What I Do
 - **Machine Learning & AI**: I design and implement predictive models, recommendation systems, and automation tools that leverage state-of-the-art algorithms.
@@ -39,5 +40,6 @@ If you're looking for a professional who can bring technical excellence and busi
 I'm always excited to take on new challenges, whether it's a short-term project or a long-term collaboration. Feel free to reach out to me on [Upwork](https://www.upwork.com/), where you can find more details about my services and client feedback.
 
 ## 📫 Contact
-- **LinkedIn:** [linkedin.com/in/thongvhoang](https://www.linkedin.com/in/thongvhoang/)
+- **Website:** [thongvhoang.github.io](https://thongvhoang.github.io)
+- **LinkedIn:** [linkedin.com/in/thongvhoang2161](https://www.linkedin.com/in/thongvhoang2161)
 - **Google Scholar:** [Profile](https://scholar.google.com/citations?user=iIYRmHsAAAAJ&hl=en)

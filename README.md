@@ -28,7 +28,7 @@ Modeling: Kimball dimensional modeling, Medallion architecture (Staging / ODS / 
 ## Selected repositories
 | Repository | What it is |
 |---|---|
-| [Real-Time-Traffic-Congestion-Forecasting](https://github.com/thongvhoang/Real-Time-Traffic-Congestion-Forecasting) | Code for our paper *Real-Time Traffic Congestion Forecasting using Prophet and Spark Streaming* |
+| [Real-Time-Traffic-Congestion-Forecasting](https://github.com/thongvhoang/Real-Time-Traffic-Congestion-Forecasting) | Repository for our paper [*Real-Time Traffic Congestion Forecasting Using Prophet and Spark Streaming*](https://doi.org/10.1007/978-3-031-15063-0_37) (ICIT 2022, Springer) |
 | [WiDS-Datathon-2021](https://github.com/thongvhoang/WiDS-Datathon-2021) | Diabetes prediction from ICU data with XGBoost (Women in Data Science Datathon, 2021) |
 | [Data-Analysis-and-Visualization](https://github.com/thongvhoang/Data-Analysis-and-Visualization) | EDA labs and an Epicurious recipe classifier served with Streamlit (university) |
 | [Statistical-Machine-Learning](https://github.com/thongvhoang/Statistical-Machine-Learning) | Classic ML algorithms in notebooks (university) |

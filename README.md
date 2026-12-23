@@ -8,7 +8,7 @@ Data Analyst working across analytics engineering, BI and machine learning. I tu
 
 **Now:** Data Analyst at Pizza4Ps. I own key business data domains, led our move from ad-hoc SQL to Dataform-managed pipelines on BigQuery, and mentor junior analysts.
 
-**Before:** built a hybrid recommender serving 3M+ users and data pipelines handling 10M+ records, trained an on-device QR code detector (over 90% mAP), and started out as a research assistant in computer vision, with a few conference papers.
+**Before:** built data pipelines and a merchant personalisation system, deployed an on-device QR code detector on Android, and started out as a research assistant in computer vision, with four peer-reviewed papers.
 
 ## Work with
 ![SQL](https://img.shields.io/badge/SQL-4479A1?logo=postgresql&logoColor=white)
@@ -23,7 +23,7 @@ Data Analyst working across analytics engineering, BI and machine learning. I tu
 ![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?logo=tensorflow&logoColor=white)
 ![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?logo=scikitlearn&logoColor=white)
 
-Modeling: Kimball dimensional modeling, Medallion architecture (Staging / ODS / Data Mart), SCD, data-quality checks.
+Data warehouse architecture & modeling: layered architecture (Medallion: Staging / ODS / Data Mart), dimensional modeling (Kimball), SCD, data-quality checks.
 
 ## Selected repositories
 | Repository | What it is |

@@ -34,3 +34,6 @@ Data warehouse architecture & modeling: layered architecture (Medallion: Staging
 | [Statistical-Machine-Learning](https://github.com/thongvhoang/Statistical-Machine-Learning) | Classic ML algorithms in notebooks (university) |
 
 Most of my production work lives in private company repositories; the repos here are research and earlier projects.
+
+## Open-source bug reports
+- [open-mmlab/mmocr](https://github.com/open-mmlab/mmocr): Reported an IndexError when training FCENet on a custom dataset ([#614](https://github.com/open-mmlab/mmocr/issues/614)), fixed by the maintainers in [#660](https://github.com/open-mmlab/mmocr/pull/660).

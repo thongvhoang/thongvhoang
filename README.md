@@ -4,9 +4,9 @@
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-thongvhoang2161-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/thongvhoang2161)
 [![Google Scholar](https://img.shields.io/badge/Google%20Scholar-Profile-4285F4?logo=googlescholar&logoColor=white)](https://scholar.google.com/citations?user=iIYRmHsAAAAJ&hl=en)
 
-Data Analyst working across analytics engineering, BI and machine learning. I turn messy business data into models, metrics and dashboards that people actually trust and use. More recently, I've been working with my team to put AI agents to work on top of that data.
+Data Analyst working across analytics engineering, BI and machine learning. I turn messy business data into models, metrics and dashboards that people actually trust and use. More recently, I've been building AI data agents with my team, so business users can ask questions of that data in plain language.
 
-**Now:** Data Analyst at Pizza4Ps. I own key business data domains, led our move from ad-hoc SQL to Dataform-managed pipelines on BigQuery, and mentor junior analysts.
+**Now:** Data Analyst at Pizza4Ps. I own key business data domains, led our move from ad-hoc SQL to Dataform-managed pipelines on BigQuery, and mentor junior analysts. In 2026 I've been working on data agents for sales and customer feedback, and a pipeline that turns multilingual guest comments into structured insight.
 
 **Before:** built data pipelines and a merchant personalisation system, deployed an on-device QR code detector on Android, and started out as a research assistant in computer vision, with four peer-reviewed papers.
 

@@ -5,7 +5,7 @@
 [![Google Scholar](https://img.shields.io/badge/Google%20Scholar-Profile-4285F4?logo=googlescholar&logoColor=white)](https://scholar.google.com/citations?user=iIYRmHsAAAAJ&hl=en)
 [![Email](https://img.shields.io/badge/Email-Contact%20me-267A82)](https://thongvhoang.github.io/#contact)
 
-Data Analyst working across analytics engineering, BI and machine learning. I turn messy business data into models, metrics and dashboards that people actually trust and use. More recently, I've been building AI data agents with my team, so business users can ask questions of that data in plain language.
+Data Analyst working across analytics engineering, BI and AI data agents. I turn messy business data into models, metrics and dashboards that people actually trust and use. The agents I build with my team let business users ask questions of that data in plain language.
 
 **Now:** Data Analyst at Pizza4Ps, covering multiple roles in the data team and taking data from raw sources to business decisions:
 - **Build the foundation:** led the move from ad-hoc SQL to Dataform-managed pipelines on BigQuery.

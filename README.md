@@ -3,6 +3,7 @@
 [![Website](https://img.shields.io/badge/Website-thongvhoang.github.io-222222?logo=githubpages&logoColor=white)](https://thongvhoang.github.io)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-thongvhoang2161-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/thongvhoang2161)
 [![Google Scholar](https://img.shields.io/badge/Google%20Scholar-Profile-4285F4?logo=googlescholar&logoColor=white)](https://scholar.google.com/citations?user=iIYRmHsAAAAJ&hl=en)
+[![Email](https://img.shields.io/badge/Email-Contact%20me-267A82)](https://thongvhoang.github.io/#contact)
 
 Data Analyst working across analytics engineering, BI and machine learning. I turn messy business data into models, metrics and dashboards that people actually trust and use. More recently, I've been building AI data agents with my team, so business users can ask questions of that data in plain language.
 
@@ -36,3 +37,6 @@ Data Analyst working across analytics engineering, BI and machine learning. I tu
 
 ## Open-source bug reports
 - [open-mmlab/mmocr](https://github.com/open-mmlab/mmocr): Reported an IndexError when training FCENet on a custom dataset ([#614](https://github.com/open-mmlab/mmocr/issues/614)), fixed by the maintainers in [#660](https://github.com/open-mmlab/mmocr/pull/660).
+
+## Contact
+For work, collaboration or a question, email me through the [contact section of my website](https://thongvhoang.github.io/#contact), or connect on [LinkedIn](https://www.linkedin.com/in/thongvhoang2161).

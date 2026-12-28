@@ -8,7 +8,7 @@ Data Analyst working across analytics engineering, BI and machine learning. I tu
 
 **Now:** Data Analyst at Pizza4Ps. I own key business data domains, led our move from ad-hoc SQL to Dataform-managed pipelines on BigQuery, and mentor junior analysts. In 2026 I've been working on AI data agents and on turning customer feedback into insight teams can act on.
 
-**Before:** built data pipelines and a merchant personalisation system, deployed an on-device QR code detector on Android, and started out as a research assistant in computer vision, with four peer-reviewed papers.
+**Before:** built data pipelines and a merchant personalization system, deployed an on-device QR code detector on Android, and started out as a research assistant in computer vision, with four peer-reviewed papers.
 
 ## Work with
 ![SQL](https://img.shields.io/badge/SQL-4479A1?logo=postgresql&logoColor=white)

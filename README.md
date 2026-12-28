@@ -25,15 +25,5 @@ Data Analyst working across analytics engineering, BI and machine learning. I tu
 
 Data warehouse architecture & modeling: layered architecture (Medallion: Staging / ODS / Data Mart), dimensional modeling (Kimball), SCD, data-quality checks.
 
-## Selected repositories
-| Repository | What it is |
-|---|---|
-| [Real-Time-Traffic-Congestion-Forecasting](https://github.com/thongvhoang/Real-Time-Traffic-Congestion-Forecasting) | Repository for our paper [*Real-Time Traffic Congestion Forecasting Using Prophet and Spark Streaming*](https://doi.org/10.1007/978-3-031-15063-0_37) (ICIT 2022, Springer) |
-| [WiDS-Datathon-2021](https://github.com/thongvhoang/WiDS-Datathon-2021) | Diabetes prediction from ICU data with XGBoost (Women in Data Science Datathon, 2021) |
-| [Data-Analysis-and-Visualization](https://github.com/thongvhoang/Data-Analysis-and-Visualization) | EDA labs and an Epicurious recipe classifier served with Streamlit (university) |
-| [Statistical-Machine-Learning](https://github.com/thongvhoang/Statistical-Machine-Learning) | Classic ML algorithms in notebooks (university) |
-
-Most of my production work lives in private company repositories; the repos here are research and earlier projects.
-
 ## Open-source bug reports
 - [open-mmlab/mmocr](https://github.com/open-mmlab/mmocr): Reported an IndexError when training FCENet on a custom dataset ([#614](https://github.com/open-mmlab/mmocr/issues/614)), fixed by the maintainers in [#660](https://github.com/open-mmlab/mmocr/pull/660).

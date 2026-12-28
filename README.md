@@ -6,11 +6,16 @@
 
 Data Analyst working across analytics engineering, BI and machine learning. I turn messy business data into models, metrics and dashboards that people actually trust and use. More recently, I've been building AI data agents with my team, so business users can ask questions of that data in plain language.
 
-**Now:** Data Analyst at Pizza4Ps. I own key business data domains, led our move from ad-hoc SQL to Dataform-managed pipelines on BigQuery, and mentor junior analysts. In 2026 I've been working on AI data agents and on turning customer feedback into insight teams can act on.
+**Now:** Data Analyst at Pizza4Ps, covering multiple roles in the data team and taking data from raw sources to business decisions:
+- **Build the foundation:** led the move from ad-hoc SQL to Dataform-managed pipelines on BigQuery.
+- **Keep it trusted:** data owner for key business domains (quality, metric consistency, documentation, lineage).
+- **Turn it into decisions:** core KPIs and dashboards that leadership and operations rely on.
+- **Extend it with AI:** AI data agents built with my team, and customer feedback turned into insight teams can act on.
+- **Connect it to people:** work directly with senior stakeholders and mentor junior analysts.
 
 **Before:** built data pipelines and a merchant personalization system, deployed an on-device QR code detector on Android, and started out as a research assistant in computer vision, with four peer-reviewed papers.
 
-## Work with
+## Skills
 ![SQL](https://img.shields.io/badge/SQL-4479A1?logo=postgresql&logoColor=white)
 ![BigQuery](https://img.shields.io/badge/BigQuery-669DF6?logo=googlebigquery&logoColor=white)
 ![Dataform](https://img.shields.io/badge/Dataform-4285F4)
@@ -23,7 +28,11 @@ Data Analyst working across analytics engineering, BI and machine learning. I tu
 ![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?logo=tensorflow&logoColor=white)
 ![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?logo=scikitlearn&logoColor=white)
 
-Data warehouse architecture & modeling: layered architecture (Medallion: Staging / ODS / Data Mart), dimensional modeling (Kimball), SCD, data-quality checks.
+**Data & BI:** Data Modeling (Medallion, Kimball), KPI Design, Data Quality
+
+**AI & LLM:** AI Data Agents, LLM Text Classification, Sentiment Analysis, Prompt Engineering, LLM Evaluation
+
+**Soft Skills:** Stakeholder Management, Cross-functional Collaboration, Problem Solving, Mentoring
 
 ## Open-source bug reports
 - [open-mmlab/mmocr](https://github.com/open-mmlab/mmocr): Reported an IndexError when training FCENet on a custom dataset ([#614](https://github.com/open-mmlab/mmocr/issues/614)), fixed by the maintainers in [#660](https://github.com/open-mmlab/mmocr/pull/660).

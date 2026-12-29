@@ -29,7 +29,9 @@ Data Analyst working across analytics engineering, BI and AI data agents. I turn
 ![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?logo=tensorflow&logoColor=white)
 ![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?logo=scikitlearn&logoColor=white)
 
-**Data & BI:** Data Modeling (Medallion, Kimball), KPI Design, Data Quality
+**Data & BI:** Data Modeling (Medallion, Kimball), Data Quality
+
+**Business:** Requirements Gathering, KPI Standardization, Executive Reporting, Sales & Delivery Analytics, Customer Journey Analysis, Customer & Merchant Segmentation, Loyalty & Guest Feedback Analysis, Sales Strategy Support, Data Governance, Business Model Analysis
 
 **AI & LLM:** AI Data Agents, LLM Text Classification, Sentiment Analysis, Prompt Engineering, LLM Evaluation
 

@@ -8,7 +8,7 @@
 Data Analyst working across analytics engineering, BI and AI data agents. I turn messy business data into models, metrics and dashboards that people actually trust and use. The agents I build with my team let business users ask questions of that data in plain language.
 
 **Now:** Data Analyst at Pizza4Ps, covering multiple roles in the data team and taking data from raw sources to business decisions:
-- **Build the foundation:** worked with the team to move from ad-hoc SQL to Dataform-managed pipelines on BigQuery.
+- **Build the foundation:** worked with the team to migrate existing SQL pipelines to Dataform on BigQuery, and built most of the new ones.
 - **Keep it trusted:** data owner for key business domains (quality, metric consistency, documentation, lineage).
 - **Turn it into decisions:** core KPIs and dashboards that leadership and operations rely on.
 - **Extend it with AI:** AI data agents built with my team, and customer feedback turned into insight teams can act on.

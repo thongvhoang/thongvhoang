@@ -14,7 +14,7 @@ Data Analyst working across analytics engineering, BI and AI data agents. I turn
 - **Extend it with AI:** AI data agents built with my team, and customer feedback turned into insight teams can act on.
 - **Connect it to people:** work directly with senior stakeholders and mentor junior analysts.
 
-**Before:** built data pipelines and a merchant personalization system, deployed an on-device QR code detector on Android, and started out as a research assistant in computer vision, with four peer-reviewed papers.
+**Before:** built data pipelines and a merchant personalization system, and deployed an on-device QR code detector on Android.
 
 ## Skills
 ![SQL](https://img.shields.io/badge/SQL-4479A1?logo=postgresql&logoColor=white)
